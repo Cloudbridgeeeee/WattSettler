@@ -4,7 +4,7 @@ export const business: Business = {
   slug: 'wattsettler',
   name: 'WattSettler',
   domain: 'wattsettler.site',
-  email: 'obiora@wattsettler.site',
+  email: 'umar@wattsettler.site',
   tagline: 'Reconcile solar settlements against meter data.',
   industries: ['Energy', 'Renewable Asset Operations', 'Billing Analytics'],
   description:
@@ -45,10 +45,10 @@ export const business: Business = {
   },
   founders: [
     {
-      name: 'Obiora Chukwu',
+      name: 'Umar Garba',
       role: 'Founder & CEO',
       location: 'Lagos',
-      bio: 'Obiora is a project finance analyst who has spent years closing monthly settlements for commercial solar portfolios — lining up meter exports, offtaker invoices and power purchase agreement schedules in spreadsheets. Obiora founded WattSettler so finance teams can see exactly why an invoice differs from what the meter and the contract say it should be.',
+      bio: 'Umar is a project finance analyst who has spent years closing monthly settlements for commercial solar portfolios — lining up meter exports, offtaker invoices and power purchase agreement schedules in spreadsheets. Umar founded WattSettler so finance teams can see exactly why an invoice differs from what the meter and the contract say it should be.',
       focus: ['Solar project finance', 'Offtaker settlements', 'Product direction'],
       quote: 'Every kilowatt-hour on the meter should be traceable to a line on the bill — or to a reason it is not.',
     },
@@ -168,7 +168,7 @@ export const business: Business = {
     heading: 'Built by people who have closed solar settlements by hand.',
     paragraphs: [
       'WattSettler helps solar finance teams check every settlement against the meter and the contract. It turns scattered exports, statements and schedules into one reviewable calculation per period.',
-      'Obiora Chukwu spent years reconciling commercial solar settlements in spreadsheets and saw the same rate, period and data errors repeat across portfolios. Halima Sule builds the meter pipeline, tariff extraction and calculation engine on AWS, so every number can be traced back to its source.',
+      'Umar Garba spent years reconciling commercial solar settlements in spreadsheets and saw the same rate, period and data errors repeat across portfolios. Halima Sule builds the meter pipeline, tariff extraction and calculation engine on AWS, so every number can be traced back to its source.',
     ],
     principles: [
       { title: 'Evidence before action', body: 'Every flagged difference comes with its intervals and clauses.' },

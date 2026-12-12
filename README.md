@@ -7,10 +7,10 @@ Settlement reconciliation software for solar project finance teams. WattSettler 
 Marketing website and interactive product demonstration for WattSettler.
 
 - Industry: Energy, Renewable Asset Operations, Billing Analytics
-- Founder: Obiora Chukwu (Founder & CEO)
+- Founder: Umar Garba (Founder & CEO)
 - Co-founder: Halima Sule (Co-founder & CTO)
 
-- Contact: obiora@wattsettler.site
+- Contact: umar@wattsettler.site
 - Business model: Per-site monthly subscriptions
 
 ## Stack
