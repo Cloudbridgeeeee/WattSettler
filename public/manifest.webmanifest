@@ -1,0 +1,16 @@
+{
+  "name": "WattSettler",
+  "short_name": "WattSettler",
+  "description": "Settlement reconciliation software for solar project finance teams. WattSettler normalises meter data, extracts billing terms from contracts for staff confirmation, calculates expected amounts and flags differences against each invoice so finance teams can review before acting.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07110d",
+  "theme_color": "#07110d",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

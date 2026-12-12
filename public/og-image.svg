@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="r" cx="0.8" cy="0" r="0.9"><stop offset="0" stop-color="#ffd23a" stop-opacity=".35"/><stop offset="1" stop-color="#07110d" stop-opacity="0"/></radialGradient>
+    <radialGradient id="r2" cx="0.05" cy="1" r="0.7"><stop offset="0" stop-color="#4fd3f2" stop-opacity=".25"/><stop offset="1" stop-color="#07110d" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#07110d"/>
+  <rect width="1200" height="630" fill="url(#r)"/>
+  <rect width="1200" height="630" fill="url(#r2)"/>
+  <g transform="translate(80 90) scale(1.4)"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd23a"/><stop offset="1" stop-color="#4fd3f2"/></linearGradient></defs><circle cx="32" cy="32" r="28" fill="url(#g)"/><path d="M35 10L18 36h13l-3 18 17-26H32z" fill="#7fe0a8"/></g>
+  <text x="190" y="150" font-family="Unbounded, sans-serif" font-size="54" font-weight="600" fill="#eef6f0">WattSettler</text>
+  <text x="80" y="330" font-family="Unbounded, sans-serif" font-size="72" font-weight="600" fill="#eef6f0">Reconcile solar</text>
+  <text x="80" y="414" font-family="Unbounded, sans-serif" font-size="72" font-weight="600" fill="#eef6f0">settlements against</text>
+  <text x="80" y="498" font-family="Unbounded, sans-serif" font-size="72" font-weight="600" fill="#eef6f0">meter data.</text>
+  <text x="80" y="560" font-family="monospace" font-size="24" fill="#ffd23a" letter-spacing="4">ENERGY  ·  RENEWABLE ASSET OPERATIONS  ·  BILLING ANALYTICS</text>
+</svg>
