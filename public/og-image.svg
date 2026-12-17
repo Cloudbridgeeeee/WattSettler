@@ -1,15 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
-  <defs>
-    <radialGradient id="r" cx="0.8" cy="0" r="0.9"><stop offset="0" stop-color="#ffd23a" stop-opacity=".35"/><stop offset="1" stop-color="#07110d" stop-opacity="0"/></radialGradient>
-    <radialGradient id="r2" cx="0.05" cy="1" r="0.7"><stop offset="0" stop-color="#4fd3f2" stop-opacity=".25"/><stop offset="1" stop-color="#07110d" stop-opacity="0"/></radialGradient>
-  </defs>
-  <rect width="1200" height="630" fill="#07110d"/>
-  <rect width="1200" height="630" fill="url(#r)"/>
-  <rect width="1200" height="630" fill="url(#r2)"/>
-  <g transform="translate(80 90) scale(1.4)"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd23a"/><stop offset="1" stop-color="#4fd3f2"/></linearGradient></defs><circle cx="32" cy="32" r="28" fill="url(#g)"/><path d="M35 10L18 36h13l-3 18 17-26H32z" fill="#7fe0a8"/></g>
-  <text x="190" y="150" font-family="Unbounded, sans-serif" font-size="54" font-weight="600" fill="#eef6f0">WattSettler</text>
-  <text x="80" y="330" font-family="Unbounded, sans-serif" font-size="72" font-weight="600" fill="#eef6f0">Reconcile solar</text>
-  <text x="80" y="414" font-family="Unbounded, sans-serif" font-size="72" font-weight="600" fill="#eef6f0">settlements against</text>
-  <text x="80" y="498" font-family="Unbounded, sans-serif" font-size="72" font-weight="600" fill="#eef6f0">meter data.</text>
-  <text x="80" y="560" font-family="monospace" font-size="24" fill="#ffd23a" letter-spacing="4">ENERGY  ·  RENEWABLE ASSET OPERATIONS  ·  BILLING ANALYTICS</text>
+  <rect width="1200" height="630" fill="#f2f4f5"/>
+  <rect x="770" y="0" width="430" height="630" fill="#1d3557"/>
+  <g transform="translate(80 78) scale(0.9)"><circle cx="32" cy="32" r="28" fill="#1d3557" /><path d="M35 10L18 36h13l-3 18 17-26H32z" fill="#7fd3e8" /></g>
+  <text x="152" y="122" font-family="Sora, Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="600" fill="#0d1520" letter-spacing="-1">WattSettler</text>
+  <text x="80" y="300" font-family="Sora, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#0d1520" letter-spacing="-2">Know what the meter</text>
+  <text x="80" y="376" font-family="Sora, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#0d1520" letter-spacing="-2">says the invoice</text>
+  <text x="80" y="452" font-family="Sora, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#0d1520" letter-spacing="-2">should have been.</text>
+  <rect x="80" y="498" width="160" height="6" rx="3" fill="#7fd3e8"/>
+  <g transform="translate(820 150) scale(3.2)"><circle cx="32" cy="32" r="28" fill="#7fd3e8" /><path d="M35 10L18 36h13l-3 18 17-26H32z" fill="#f2f4f5" /></g>
+  <text x="820" y="420" font-family="Sora, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f2f4f5" fill-opacity=".85">Reconcile solar</text>
+  <text x="820" y="454" font-family="Sora, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f2f4f5" fill-opacity=".85">settlements against</text>
+  <text x="820" y="488" font-family="Sora, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f2f4f5" fill-opacity=".85">meter data.</text>
 </svg>
